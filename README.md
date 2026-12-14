@@ -3,7 +3,14 @@
 Previsões sobre a sucessão presidencial em Angola, registadas **antes** de os acontecimentos se darem.
 
 - [`registry.csv`](registry.csv): uma linha por previsão, com data de registo, pergunta, critério de resolução, condição, prazo e probabilidade.
-- [`MANIFESTO_PUBLICO.txt`](MANIFESTO_PUBLICO.txt): SHA-256 dos ficheiros (de acesso restrito) que produziram as previsões.
+- [`MANIFESTO_PUBLICO.txt`](MANIFESTO_PUBLICO.txt): SHA-256 dos ficheiros que produziram as previsões.
+- [`02_e_depois_disto/data/`](02_e_depois_disto/data/): dados da segunda publicação, *E depois disto…*:
+  - `parallel_cases.csv`: os casos de sucessão comparáveis, codificados;
+  - `parallel_codebook.csv`: o significado e a regra de codificação de cada variável;
+  - `parallel_cases_scored.csv`: os casos com as pontuações calculadas;
+  - `backtest_results.csv`: o backtest das previsões nos casos passados.
+
+  O SHA-256 de cada um destes ficheiros coincide com o registado em `MANIFESTO_PUBLICO.txt` (`sha256sum -c` a partir da pasta certa, ou compare à mão).
 
 ## Regras
 
