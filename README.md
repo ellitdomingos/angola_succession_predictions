@@ -8,7 +8,9 @@ Previsões sobre a sucessão presidencial em Angola, registadas **antes** de os 
   - `parallel_cases.csv`: os casos de sucessão comparáveis, codificados;
   - `parallel_codebook.csv`: o significado e a regra de codificação de cada variável;
   - `parallel_cases_scored.csv`: os casos com as pontuações calculadas;
-  - `backtest_results.csv`: o backtest das previsões nos casos passados.
+  - `backtest_results.csv`: o backtest das previsões nos casos passados;
+  - `lideranca.csv`: se o antecessor deixou a liderança do partido até 12 e até 36 meses depois, com o critério usado;
+  - `fontes.csv`: as fontes consultadas para cada caso (URL e data de consulta).
 
   O SHA-256 de cada um destes ficheiros coincide com o registado em `MANIFESTO_PUBLICO.txt` (`sha256sum -c` a partir da pasta certa, ou compare à mão).
 
