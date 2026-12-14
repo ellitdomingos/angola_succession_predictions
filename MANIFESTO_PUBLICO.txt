@@ -1,4 +1,6 @@
-# Angola Succession Dataset — ficheiros de acesso restrito, v1.2 (2026-12-13)
+# Angola Succession Dataset — ficheiros que produziram as previsões, v1.2 (2026-12-13)
+# Dados (02_e_depois_disto/data/*.csv): públicos, CC BY 4.0, em github.com/ellitdomingos/angola_succession_predictions
+# Scripts e relatórios: a pedido (Zenodo, acesso restrito)
 # Verificar: sha256sum <ficheiro>  (Linux/macOS)  |  Get-FileHash <ficheiro> (Windows)
 
 51a576fda20aaa2e16ca188a0189ab4a50c82fb0f35fb46b31cde13e1c2b196e  02_e_depois_disto/data/parallel_cases.csv
